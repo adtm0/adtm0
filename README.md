@@ -17,5 +17,6 @@ I build things for the web — backends, frontends, and everything in between.
 ## 📬 Let's connect
 - 🌐 [adtm0.github.io](https://adtm0.github.io)
 - 📧 malanog.aubrey@gmail.com
+- 💼 [linkedin.com/in/adtm0](https://linkedin.com/in/adtm0)
 
 ![Open to opportunities](https://img.shields.io/badge/Status-Open%20to%20opportunities-brightgreen?style=flat)
